@@ -1,0 +1,70 @@
+[
+ {
+  "index": 68,
+  "name": "alsa_output.pci-0000_04_00.5-platform-nau8821-max.HiFi__Speaker__sink",
+  "description": "Audio Coprocessor Speaker",
+  "state": "IDLE",
+  "mute": false,
+  "volume": {
+   "front-left": {
+    "value": 32768,
+    "value_percent": "50%",
+    "db": "-18.06 dB"
+   },
+   "front-right": {
+    "value": 32768,
+    "value_percent": "50%",
+    "db": "-18.06 dB"
+   }
+  },
+  "active_port": "[Out] Speaker",
+  "ports": [
+   {
+    "name": "[Out] Speaker",
+    "description": "Speaker",
+    "type": "Speaker",
+    "availability": "availability unknown"
+   }
+  ],
+  "properties": {
+   "alsa.card": "1",
+   "alsa.card_name": "sof-nau8821-max",
+   "device.profile.description": "Speaker",
+   "node.nick": "Speaker"
+  }
+ },
+ {
+  "index": 69,
+  "name": "alsa_output.pci-0000_04_00.5-platform-nau8821-max.HiFi__Headphones__sink",
+  "description": "Audio Coprocessor Headphones",
+  "state": "IDLE",
+  "mute": false,
+  "volume": {
+   "front-left": {
+    "value": 32768,
+    "value_percent": "50%",
+    "db": "-18.06 dB"
+   },
+   "front-right": {
+    "value": 32768,
+    "value_percent": "50%",
+    "db": "-18.06 dB"
+   }
+  },
+  "active_port": "[Out] Headphones",
+  "ports": [
+   {
+    "name": "[Out] Headphones",
+    "description": "Headphones",
+    "type": "Headphones",
+    "availability": "available"
+   }
+  ],
+  "properties": {
+   "alsa.card": "1",
+   "alsa.card_name": "sof-nau8821-max",
+   "device.profile.description": "Headphones",
+   "node.nick": "Headphones"
+  }
+ }
+]

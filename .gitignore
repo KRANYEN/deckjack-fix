@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# post drafts are kept locally only
+posts/

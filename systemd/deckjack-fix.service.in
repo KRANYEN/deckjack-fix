@@ -1,0 +1,18 @@
+[Unit]
+Description=DeckJack Fix - community workaround for Steam Deck 3.5 mm headphone volume buttons (SteamOS #1593, unofficial)
+After=pipewire-pulse.socket wireplumber.service
+Wants=pipewire-pulse.socket
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+ExecStart=@PYTHON@ -I @DATADIR@/deckjack_fix.py --service
+Restart=always
+RestartSec=5
+# 75 = another instance is already running: do not restart
+RestartPreventExitStatus=75
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target
